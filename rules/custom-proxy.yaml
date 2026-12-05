@@ -40,4 +40,9 @@ payload:
   - DOMAIN-SUFFIX,fanart.tv
   - DOMAIN-SUFFIX,amll.dev
   - DOMAIN-SUFFIX,acoustid.org
-  
+
+  # limusic 相关
+  - DOMAIN,lyricsplus.binimum.org
+  - DOMAIN,unison.betterlyrics.org
+  - DOMAIN,lyrics.limusic.app
+  - DOMAIN-SUFFIX,lrclib.net
